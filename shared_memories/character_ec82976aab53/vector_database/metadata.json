@@ -1,0 +1,78 @@
+[
+  {
+    "content": "皇上，我在北方打了大胜仗",
+    "memory_type": "conversation",
+    "timestamp": "2025-09-13T00:56:45.054101",
+    "metadata": {
+      "source_user_id": "char_006",
+      "involved_users": [
+        "char_006"
+      ],
+      "character_name": "朱元璋",
+      "tags": [],
+      "content_length": 12,
+      "share_reason": "军事胜利属于重要公开事件，涉及国家利益和多人参与，具有高度共享价值",
+      "original_input": "皇上，我在北方打了大胜仗",
+      "mentioned_users": [],
+      "source_user_character_name": "朱棣"
+    }
+  },
+  {
+    "content": "不知朱棣在北方的战事如何了？",
+    "memory_type": "conversation",
+    "timestamp": "2025-09-13T00:58:10.593016",
+    "metadata": {
+      "source_user_id": "char_002",
+      "involved_users": [
+        "char_002"
+      ],
+      "character_name": "朱元璋",
+      "tags": [],
+      "content_length": 14,
+      "share_reason": "涉及历史事件信息，具有公开性和共享价值",
+      "original_input": "不知朱棣在北方的战事如何了？",
+      "mentioned_users": [],
+      "source_user_character_name": "马皇后"
+    }
+  },
+  {
+    "content": "我和你介绍一个人，他叫马六，是我的亲弟弟",
+    "memory_type": "conversation",
+    "timestamp": "2025-09-13T01:13:59.240080",
+    "metadata": {
+      "source_user_id": "char_002",
+      "involved_users": [
+        "char_002"
+      ],
+      "character_name": "朱元璋",
+      "tags": [
+        "家庭"
+      ],
+      "content_length": 20,
+      "share_reason": "涉及家人关系的重要信息，属于应共享的家庭成员信息",
+      "original_input": "我和你介绍一个人，他叫马六，是我的亲弟弟",
+      "mentioned_users": [],
+      "source_user_character_name": "马皇后"
+    }
+  },
+  {
+    "content": "母亲去哪里了？",
+    "memory_type": "conversation",
+    "timestamp": "2026-01-02T01:03:08.776472",
+    "metadata": {
+      "source_user_id": "char_003",
+      "involved_users": [
+        "char_003"
+      ],
+      "character_name": "朱元璋",
+      "tags": [
+        "家庭"
+      ],
+      "content_length": 7,
+      "share_reason": "涉及家人行踪，属于重要信息且与家庭成员相关，通常需要共享给相关家人",
+      "original_input": "母亲去哪里了？",
+      "mentioned_users": [],
+      "source_user_character_name": "朱标"
+    }
+  }
+]

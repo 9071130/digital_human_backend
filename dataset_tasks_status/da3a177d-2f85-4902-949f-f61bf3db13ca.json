@@ -1,0 +1,29 @@
+[
+  {
+    "status": "running",
+    "timestamp": "2026-01-02 00:16:02",
+    "book_name": "小星星",
+    "role_name": "王然",
+    "total_chunks": 2,
+    "max_concurrent": 100,
+    "start_time": "2026-01-02 00:16:02"
+  },
+  {
+    "status": "processing",
+    "timestamp": "2026-01-02 00:16:17",
+    "book_name": "小星星",
+    "role_name": "王然",
+    "completed_chunks": 2,
+    "total_chunks": 2,
+    "success_rate": "2/2"
+  },
+  {
+    "status": "success",
+    "timestamp": "2026-01-02 00:16:17",
+    "book_name": "小星星",
+    "role_name": "王然",
+    "processing_time_seconds": 14.91,
+    "generated_conversations": 0,
+    "success_rate": "0/2"
+  }
+]

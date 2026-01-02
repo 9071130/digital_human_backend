@@ -1,0 +1,15 @@
+[
+  {
+    "status": "running",
+    "timestamp": "2025-05-13 12:20:03"
+  },
+  {
+    "status": "success",
+    "timestamp": "2025-05-13 18:45:10",
+    "book_name": "西游记",
+    "role_name": "唐僧",
+    "processing_time_seconds": 341.98,
+    "generated_conversations": 381,
+    "success_rate": "381/3387"
+  }
+]

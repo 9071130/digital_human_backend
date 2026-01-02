@@ -1,0 +1,29 @@
+[
+  {
+    "status": "running",
+    "timestamp": "2025-09-13 00:36:46",
+    "book_name": "三国演义",
+    "role_name": "刘备",
+    "total_chunks": 2,
+    "max_concurrent": 100,
+    "start_time": "2025-09-13 00:36:46"
+  },
+  {
+    "status": "processing",
+    "timestamp": "2025-09-13 00:37:25",
+    "book_name": "三国演义",
+    "role_name": "刘备",
+    "completed_chunks": 2,
+    "total_chunks": 2,
+    "success_rate": "2/2"
+  },
+  {
+    "status": "success",
+    "timestamp": "2025-09-13 00:37:25",
+    "book_name": "三国演义",
+    "role_name": "刘备",
+    "processing_time_seconds": 39.12,
+    "generated_conversations": 2,
+    "success_rate": "2/2"
+  }
+]

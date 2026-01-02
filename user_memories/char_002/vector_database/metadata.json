@@ -1,0 +1,42 @@
+[
+  {
+    "content": "不知朱棣在北方的战事如何了？",
+    "memory_type": "conversation",
+    "timestamp": "2025-09-13T00:58:10.315675",
+    "metadata": {
+      "speaker": "user",
+      "importance": 0.5,
+      "conversation_pair": false
+    }
+  },
+  {
+    "content": "朱棣有建议你吃什么肉吗？",
+    "memory_type": "conversation",
+    "timestamp": "2025-09-13T01:02:30.648531",
+    "metadata": {
+      "speaker": "user",
+      "importance": 0.4,
+      "conversation_pair": false
+    }
+  },
+  {
+    "content": "朱棣建议你吃什么肉啊？",
+    "memory_type": "conversation",
+    "timestamp": "2025-09-13T01:04:19.794373",
+    "metadata": {
+      "speaker": "user",
+      "importance": 0.4,
+      "conversation_pair": false
+    }
+  },
+  {
+    "content": "我和你介绍一个人，他叫马六，是我的亲弟弟",
+    "memory_type": "conversation",
+    "timestamp": "2025-09-13T01:13:58.988961",
+    "metadata": {
+      "speaker": "user",
+      "importance": 0.7,
+      "conversation_pair": false
+    }
+  }
+]

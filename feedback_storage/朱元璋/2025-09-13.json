@@ -1,0 +1,10 @@
+[
+  {
+    "feedback_id": "9a1c4d6e-82f1-41e5-9baf-53f3ad8d9f12",
+    "timestamp": "2025-09-13T10:32:45.123456",
+    "character_name": "Sherlock Holmes",
+    "history": "Human: Holmes, do you remember what clue I found yesterday?\nAssistant: Yes, it was the footprint near the window.\nHuman: Holmes, I solved the puzzle before you did.",
+    "rejected_response": "Impossible! No one can outsmart me, the great Sherlock Holmes. You must be mistaken.",
+    "preferred_response": "Impressive! You truly have a sharp mind."
+  }
+]

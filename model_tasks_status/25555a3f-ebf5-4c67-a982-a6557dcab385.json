@@ -1,0 +1,29 @@
+[
+    {
+      "status": "running",
+      "timestamp": "2025-09-07 20:33:58",
+      "book_name": "明朝那些事儿",
+      "role_name": "朱元璋",
+      "total_chunks": 3387,
+      "max_concurrent": 100,
+      "start_time": "2025-09-07 20:33:58"
+    },
+    {
+      "status": "processing",
+      "timestamp": "2025-09-07 20:39:40",
+      "book_name": "明朝那些事儿",
+      "role_name": "朱元璋",
+      "completed_chunks": 3384,
+      "total_chunks": 3387,
+      "success_rate": "3384/3387"
+    },
+    {
+      "status": "success",
+      "timestamp": "2025-09-07 20:39:40",
+      "book_name": "明朝那些事儿",
+      "role_name": "朱元璋",
+      "processing_time_seconds": 341.98,
+      "generated_conversations": 381,
+      "success_rate": "381/3387"
+    }
+  ]

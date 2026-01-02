@@ -1,0 +1,14 @@
+[
+  {
+    "timestamp": "2025-12-17T15:37:49.708572",
+    "user_input": "好的，他在哪里？",
+    "importance": 0.2,
+    "conversation_id": "29e7415e-1f03-4dba-ac7b-0dcfd5b13e6a"
+  },
+  {
+    "timestamp": "2025-12-17T15:59:23.455975",
+    "user_input": "我是谁啊？",
+    "importance": 0.2,
+    "conversation_id": "a5fe7713-ee59-46a6-8cd2-09c33a6a624e"
+  }
+]

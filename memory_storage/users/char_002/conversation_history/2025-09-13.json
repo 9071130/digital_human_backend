@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2025-09-13T00:58:10.054136",
+    "user_input": "不知朱棣在北方的战事如何了？",
+    "importance": 0.5,
+    "conversation_id": "91348f37-c7ba-4b88-b053-a491baa3bfc4"
+  },
+  {
+    "timestamp": "2025-09-13T01:02:30.412089",
+    "user_input": "朱棣有建议你吃什么肉吗？",
+    "importance": 0.4,
+    "conversation_id": "1aed7094-d654-4800-897d-d85f93afed08"
+  },
+  {
+    "timestamp": "2025-09-13T01:04:19.529489",
+    "user_input": "朱棣建议你吃什么肉啊？",
+    "importance": 0.4,
+    "conversation_id": "4055a66b-4347-4c21-83e1-078edd06d24e"
+  },
+  {
+    "timestamp": "2025-09-13T01:13:58.734868",
+    "user_input": "我和你介绍一个人，他叫马六，是我的亲弟弟",
+    "importance": 0.7,
+    "conversation_id": "e661d5b3-da6a-42f3-84ca-098d2030436f"
+  }
+]

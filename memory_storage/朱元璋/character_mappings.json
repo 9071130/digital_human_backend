@@ -1,0 +1,22 @@
+{
+  "character_names": {
+    "char_001": "朱元璋",
+    "char_002": "马皇后",
+    "char_003": "朱标",
+    "char_004": "朱樉",
+    "char_005": "朱棡",
+    "char_006": "朱棣",
+    "char_007": "徐达",
+    "char_008": "常遇春",
+    "char_009": "李善长",
+    "char_010": "刘基",
+    "char_011": "汤和",
+    "char_012": "朱文正",
+    "char_014": "蓝玉",
+    "char_015": "胡惟庸"
+  },
+  "character_relationships": {},
+  "character_id": "char_001",
+  "character_name": "朱元璋",
+  "last_updated": "2025-12-17T15:33:44.425099"
+}
